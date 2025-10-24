@@ -1,0 +1,32 @@
+{
+  "cafe_name": "Café \"Kleine Auszeit\"",
+  "cafe_id": 215,
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Café%20Kleine%20Auszeit&query_place_id=ChIJxdfpvq9VqEcRuZ96bYIsFyo",
+  "tripadvisor_url": "https://www.tripadvisor.com/Restaurant_Review-g187323-d27835835-Reviews-Cafe_Kleine_Auszeit-Berlin.html",
+  "facebook_url": "https://www.facebook.com/auszeittegel/",
+  "rating_summary": {
+    "note": "Review data was limited during research. The café appears to be newer or have limited online reviews."
+  },
+  "reviews": [
+    {
+      "source": "Research Note",
+      "note": "This café is listed on multiple platforms including TripAdvisor, 11880.com business directory, and has a Facebook presence. Limited public reviews were accessible during research, suggesting this is either a newer establishment or maintains a more local, word-of-mouth customer base."
+    }
+  ],
+  "highlights": [
+    "Cozy atmosphere perfect for a timeout from busy city life",
+    "Located in Berlin Tegel neighborhood",
+    "Offers coffee, food, cakes and tarts (Kaffee, Speisen, Kuchen und Torten)",
+    "Local neighborhood café with personal touch"
+  ],
+  "last_updated": "2024-10-24",
+  "research_sources": [
+    "Google Maps",
+    "TripAdvisor listing",
+    "Facebook page (auszeittegel)",
+    "11880.com business directory",
+    "General web search"
+  ],
+  "data_quality": "moderate",
+  "notes": "While comprehensive review data was not accessible, the café is verified across multiple platforms and has an active presence in the Berlin Tegel community. The name 'Kleine Auszeit' (Little Timeout) suggests a focus on providing a relaxing environment for visitors."
+}
